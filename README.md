@@ -1,61 +1,80 @@
-<h1 align="center">Hi, I'm Fauzan Adzma 👋</h1>
-<p align="center">
-  Fullstack Web & Mobile Developer<br/>
-  Building CLI tools, chat apps, and a few experiments in low-level land 🗿
-</p>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7AA2F7,100:BB9AF7&height=200&section=header&text=Fauzan%20Adzma&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fullstack%20Web%20%26%20Mobile%20Developer&descAlignY=60&descSize=18" width="100%"/>
+
+<a href="https://github.com/Fauzansyz">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=7AA2F7&center=true&vCenter=true&width=620&lines=Hi%2C+Assalamu'alaikum!+%F0%9F%91%8B;Building+CLI+tools+%26+chat+apps;Web+%7C+Mobile+%7C+a+bit+of+low-level+%F0%9F%97%BF;Living+in+Neovim+%E2%9D%A4%EF%B8%8F;Learning+Rust+%26+Go+every+day" alt="Typing SVG" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Fauzansyz&style=for-the-badge&color=7AA2F7&label=PROFILE+VIEWS" alt="views"/>
+<img src="https://img.shields.io/github/followers/Fauzansyz?style=for-the-badge&color=BB9AF7&logo=github" alt="followers"/>
+
+</div>
 
 ---
 
-## 🚀 Featured Projects
+## 👨‍💻 About Me
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**Jack**](https://github.com/Fauzansyz/Jack) | CLI toolkit to scaffold JS projects (React, Next.js, Vite, Tailwind) in one command | JavaScript, npx |
-| [**Whispr**](https://whispr-pi-peach.vercel.app) | Anonymous instant messaging app | Next.js, NeonDB |
-| [**ChatRTC**](https://chat-rtc.vercel.app) | Real-time chat app focused on speed and security | JavaScript |
-| [**Wthr.io**](https://github.com/Fauzansyz/Wthr.io-repo) | Weather app for Android | Kotlin |
-| [**Tiktokly**](https://github.com/Fauzansyz/Tiktokly) | Simple video downloader app (archived) | Kotlin |
-| [**ZanOS**](https://github.com/Fauzansyz/ZanOS) | Hobby operating system built from scratch | C |
-
-More: [Scaffy](https://github.com/Fauzansyz/Scaffy) • [FileX](https://github.com/Fauzansyz/FileX) • [TimeModoro](https://github.com/Fauzansyz/TimeModoro) • [Nvim-config](https://github.com/Fauzansyz/Nvim-config)
+```js
+const fauzan = {
+  role: "Fullstack Web & Mobile Developer",
+  currentlyBuilding: "Jack, a CLI toolkit to scaffold JS projects",
+  learning: ["Rust", "Go", "Jetpack Compose"],
+  editor: "Neovim (config updated almost daily)",
+  funFact: "Wrote a hobby OS in C just because I was bored 🗿",
+  goal: "Becoming a better developer and a better person",
+};
+```
 
 ## 🧰 Tech Stack
 
-**Web**
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
+<div align="center">
 
-**Mobile & Systems**
-![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,php,kotlin,c,cpp,go,rust,postgres,firebase,vercel,neovim,git&perline=8" alt="skills"/>
 
-**Tools**
-![Neovim](https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34)
+</div>
 
-## 🌱 Currently
-- Building **Jack**, a CLI scaffolding kit
-- Learning **Rust**, **Go**, and **Jetpack Compose**
-- Living in Neovim and tweaking my config daily
+## 🚀 Featured Projects
 
-## 📊 Stats
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Fauzansyz&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fauzansyz&theme=tokyonight&layout=compact"/>
-</p>
-<p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=Fauzansyz&theme=tokyonight"/>
-</p>
+<div align="center">
 
-## 📫 Let's connect
-[![Portfolio](https://img.shields.io/badge/Portfolio-zandeveloper.my.id-black?style=flat&logo=safari&logoColor=white)](https://www.zandeveloper.my.id)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/coding_ngin)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:fauzanadzma10@gmail.com)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_A_Coffee-F7CA88?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/fauzanadzmn)
+<a href="https://github.com/Fauzansyz/Jack"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Fauzansyz&repo=Jack&theme=tokyonight&hide_border=true"/></a>
+<a href="https://github.com/Fauzansyz/Whispr"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Fauzansyz&repo=Whispr&theme=tokyonight&hide_border=true"/></a>
+<a href="https://github.com/Fauzansyz/ChatRTC"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Fauzansyz&repo=ChatRTC&theme=tokyonight&hide_border=true"/></a>
+<a href="https://github.com/Fauzansyz/Wthr.io-repo"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Fauzansyz&repo=Wthr.io-repo&theme=tokyonight&hide_border=true"/></a>
+<a href="https://github.com/Fauzansyz/Tiktokly"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Fauzansyz&repo=Tiktokly&theme=tokyonight&hide_border=true"/></a>
+<a href="https://github.com/Fauzansyz/ZanOS"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Fauzansyz&repo=ZanOS&theme=tokyonight&hide_border=true"/></a>
+
+</div>
+
+> 🔗 Live demos: [Whispr](https://whispr-pi-peach.vercel.app) • [ChatRTC](https://chat-rtc.vercel.app) • [Portfolio](https://www.zandeveloper.my.id)
+>
+> 📦 More: [Scaffy](https://github.com/Fauzansyz/Scaffy) • [FileX](https://github.com/Fauzansyz/FileX) • [TimeModoro](https://github.com/Fauzansyz/TimeModoro) • [Nvim-config](https://github.com/Fauzansyz/Nvim-config)
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Fauzansyz&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fauzansyz&theme=tokyonight&hide_border=true&layout=compact"/>
+
+<img src="https://nirzak-streak-stats.vercel.app/?user=Fauzansyz&theme=tokyonight&hide_border=true"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Fauzansyz&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+
+</div>
+
+## 📫 Let's Connect
+
+<div align="center">
+
+<a href="https://www.zandeveloper.my.id"><img src="https://img.shields.io/badge/Portfolio-7AA2F7?style=for-the-badge&logo=safari&logoColor=white"/></a>
+<a href="https://instagram.com/coding_ngin"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+<a href="mailto:fauzanadzma10@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://buymeacoffee.com/fauzanadzmn"><img src="https://img.shields.io/badge/Buy_Me_A_Coffee-F7CA88?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black"/></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7AA2F7,100:BB9AF7&height=120&section=footer" width="100%"/>
+
+</div>
