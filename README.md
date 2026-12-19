@@ -60,7 +60,15 @@ const fauzan = {
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=Fauzansyz&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"/>
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fauzansyz&theme=tokyonight&hide_border=true&layout=compact"/>
 
-<img src="https://nirzak-streak-stats.vercel.app/?user=Fauzansyz&theme=tokyonight&hide_border=true"/>
+### 🔥 Contribution Streak
+
+<img src="https://streak-stats.demolab.com?user=Fauzansyz&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="streak"/>
+
+### 🗓️ Contributions in the Last Year
+
+<img src="https://ghchart.rshah.org/7AA2F7/Fauzansyz" alt="Contributions in the last year" width="100%"/>
+
+### 📈 Activity Graph
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Fauzansyz&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
 
