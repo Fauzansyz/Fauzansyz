@@ -57,7 +57,6 @@ const fauzan = {
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Fauzansyz&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"/>
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fauzansyz&theme=tokyonight&hide_border=true&layout=compact"/>
 
 ### 🔥 Contribution Streak
