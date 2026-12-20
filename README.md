@@ -38,26 +38,20 @@ const fauzan = {
 
 ## 🚀 Featured Projects
 
-<div align="center">
+| | Project | Description | Stack |
+|:-:|---|---|---|
+| 🛠️ | [**Jack**](https://github.com/Fauzansyz/Jack) | CLI toolkit to scaffold JS projects (React, Next.js, Vite, Tailwind) in one command | JavaScript, npx |
+| 🕵️ | [**Whispr**](https://github.com/Fauzansyz/Whispr) ([demo](https://whispr-pi-peach.vercel.app)) | Anonymous instant messaging app | Next.js, NeonDB |
+| 💬 | [**ChatRTC**](https://github.com/Fauzansyz/ChatRTC) ([demo](https://chat-rtc.vercel.app)) | Real-time chat app focused on speed and security | JavaScript |
+| ⛅ | [**Wthr.io**](https://github.com/Fauzansyz/Wthr.io-repo) | Weather app for Android | Kotlin |
+| 📥 | [**Tiktokly**](https://github.com/Fauzansyz/Tiktokly) | Simple video downloader app (archived) | Kotlin |
+| 🗿 | [**ZanOS**](https://github.com/Fauzansyz/ZanOS) | Hobby operating system built from scratch | C |
 
-<a href="https://github.com/Fauzansyz/Jack"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Fauzansyz&repo=Jack&theme=tokyonight&hide_border=true"/></a>
-<a href="https://github.com/Fauzansyz/Whispr"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Fauzansyz&repo=Whispr&theme=tokyonight&hide_border=true"/></a>
-<a href="https://github.com/Fauzansyz/ChatRTC"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Fauzansyz&repo=ChatRTC&theme=tokyonight&hide_border=true"/></a>
-<a href="https://github.com/Fauzansyz/Wthr.io-repo"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Fauzansyz&repo=Wthr.io-repo&theme=tokyonight&hide_border=true"/></a>
-<a href="https://github.com/Fauzansyz/Tiktokly"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Fauzansyz&repo=Tiktokly&theme=tokyonight&hide_border=true"/></a>
-<a href="https://github.com/Fauzansyz/ZanOS"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Fauzansyz&repo=ZanOS&theme=tokyonight&hide_border=true"/></a>
+> 📦 More: [Scaffy](https://github.com/Fauzansyz/Scaffy) • [FileX](https://github.com/Fauzansyz/FileX) • [TimeModoro](https://github.com/Fauzansyz/TimeModoro) • [Nvim-config](https://github.com/Fauzansyz/Nvim-config) • [Portfolio](https://www.zandeveloper.my.id)
 
-</div>
-
-> 🔗 Live demos: [Whispr](https://whispr-pi-peach.vercel.app) • [ChatRTC](https://chat-rtc.vercel.app) • [Portfolio](https://www.zandeveloper.my.id)
->
-> 📦 More: [Scaffy](https://github.com/Fauzansyz/Scaffy) • [FileX](https://github.com/Fauzansyz/FileX) • [TimeModoro](https://github.com/Fauzansyz/TimeModoro) • [Nvim-config](https://github.com/Fauzansyz/Nvim-config)
-
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fauzansyz&theme=tokyonight&hide_border=true&layout=compact"/>
 
 ### 🔥 Contribution Streak
 
@@ -66,10 +60,6 @@ const fauzan = {
 ### 🗓️ Contributions in the Last Year
 
 <img src="https://ghchart.rshah.org/7AA2F7/Fauzansyz" alt="Contributions in the last year" width="100%"/>
-
-### 📈 Activity Graph
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Fauzansyz&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
 
 </div>
 
